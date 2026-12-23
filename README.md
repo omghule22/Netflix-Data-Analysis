@@ -41,6 +41,7 @@ This project demonstrates practical skills in data analysis, business intelligen
 ---
 
 ## 📊 Dashboard Preview
+![Netflix Data Analysis Dashboard](Netflix-Dashboard.png)
 
 The Power BI dashboard contains three report pages designed to explore Netflix content from different perspectives.
 
